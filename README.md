@@ -2,12 +2,13 @@
 <h3 align="center">I build fast, clean, mobile-friendly websites that turn visitors into clients.</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Freelance+Web+Developer;JavaScript+%7C+React+%7C+Node.js;Responsive+websites+that+convert;Open+for+freelance+projects" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Freelance+Web+Developer;Vibe+Coder+-+AI-powered+builds;JavaScript+%7C+React+%7C+Node.js;Responsive+websites+that+convert;Open+for+freelance+projects" alt="Typing intro" />
 </p>
 
 ---
 
 ### 🚀 Why work with me
+- 🤖 **Vibe coding with AI** – I pair modern AI tools with solid code skills to ship MVPs and prototypes faster
 - ⚡ **Fast delivery** – clear plan, regular updates, on-time handover
 - 📱 **Mobile-first** – every page looks sharp on phone, tablet and desktop
 - 🎯 **Built to convert** – clean layouts, clear calls to action, quick load times
